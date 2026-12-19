@@ -1,6 +1,6 @@
 ---
 name: ui-design
-description: "Unified UI design workflow that coordinates UI UX Pro Max, Impeccable, shadcn/ui, and Playwright for frontend design, implementation, audit, and browser verification."
+description: "UI Design Studio: directly build, redesign, review, or improve frontend pages and components. Combines UI UX Pro Max for design systems; Impeccable for production design direction, critique, and polish; shadcn/ui for component lookup and composition; and Playwright for real browser checks. Start from Codex /plugins → UI Design Studio → Setup, choose in /skills, or invoke with $ui-design."
 ---
 
 # UI Design Studio

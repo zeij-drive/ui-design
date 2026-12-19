@@ -26,14 +26,18 @@ codex plugin marketplace add ./ui-design
 codex plugin add ui-design --marketplace ui-design
 ```
 
-安装后新开 Codex 会话，输入 `$ui-design` 选择统一入口。用 `codex plugin list --marketplace ui-design` 查看安装状态。
+安装后，在 Codex 输入 `/plugins`，选择 **UI Design Studio** 并执行 **Setup**，即可直接启动统一技能工作流；之后直接描述 UI 设计、实现或审查任务即可。也可以输入 `/skills`，选择 **UI Design Studio** 后附上任务。
+
+插件设置已声明统一入口为 onboarding skill，所以执行 **Setup** 会直接打开 UI Design Studio。Codex 不支持把插件技能注册成一个任意的 `/ui-design` 自定义斜杠命令；这里使用 `/plugins → Setup` 作为真正可执行的斜杠启动流程。运行 `codex plugin list --marketplace ui-design` 可查看插件安装状态。
 
 ## 使用示例
 
+先通过 `/skills` 选择 **UI Design Studio**，再发送：
+
 ```text
-$ui-design 为现有 React 项目设计订单管理页，复用 shadcn/ui，包含加载、空列表和失败重试状态。
-$ui-design 只审查结账页，不改代码。按影响排序列出键盘操作、表单反馈和手机布局问题。
-$ui-design 用 Playwright 检查 http://localhost:3000 的筛选流程，对比桌面与手机截图。
+为现有 React 项目设计订单管理页，复用 shadcn/ui，包含加载、空列表和失败重试状态。
+只审查结账页，不改代码。按影响排序列出键盘操作、表单反馈和手机布局问题。
+用 Playwright 检查 http://localhost:3000 的筛选流程，对比桌面与手机截图。
 ```
 
 ## 包含内容

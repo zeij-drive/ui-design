@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Design Studio"
+  short_description: "Design, build, audit and test a frontend with four integrated tools."
+  default_prompt: "Use $ui-design to design, build, audit, or verify this frontend."
