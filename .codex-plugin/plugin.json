@@ -1,0 +1,36 @@
+{
+  "name": "ui-design",
+  "version": "1.0.0",
+  "description": "Unified UI design engineering toolkit combining UI UX Pro Max, Impeccable, shadcn/ui, and Playwright.",
+  "author": {
+    "name": "zeij-drive"
+  },
+  "homepage": "https://github.com/zeij-drive/ui-design",
+  "repository": "https://github.com/zeij-drive/ui-design",
+  "license": "SEE LICENSES/",
+  "keywords": [
+    "ui",
+    "ux",
+    "design-system",
+    "shadcn",
+    "playwright",
+    "accessibility",
+    "frontend"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "UI Design Studio",
+    "shortDescription": "Design, build, audit, and verify polished frontend interfaces.",
+    "longDescription": "A unified frontend design workflow: UI UX Pro Max supplies searchable design intelligence, Impeccable provides design direction and polish commands, shadcn/ui manages source-based components and registries, and Playwright automates browser verification.",
+    "developerName": "zeij-drive",
+    "category": "Engineering",
+    "capabilities": ["Read", "Write", "Interactive"],
+    "websiteURL": "https://github.com/zeij-drive/ui-design",
+    "defaultPrompt": [
+      "Design and implement this page with the UI Design Studio workflow",
+      "Audit this frontend for UX, accessibility, responsive behavior, and visual polish",
+      "Verify this UI in a browser with Playwright and fix the issues you find"
+    ]
+  }
+}

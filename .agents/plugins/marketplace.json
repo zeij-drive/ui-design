@@ -1,0 +1,20 @@
+{
+  "name": "ui-design",
+  "interface": {
+    "displayName": "UI Design Studio"
+  },
+  "plugins": [
+    {
+      "name": "ui-design",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

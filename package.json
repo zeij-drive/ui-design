@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "name": "ui-design-plugin",
+  "type": "module",
+  "scripts": { "verify": "node scripts/verify-plugin.mjs" }
+}
