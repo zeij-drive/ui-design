@@ -26,13 +26,15 @@ codex plugin marketplace add ./ui-design
 codex plugin add ui-design --marketplace ui-design
 ```
 
-安装后，在 Codex 输入 `/plugins`，选择 **UI Design Studio** 并执行 **Setup**，即可直接启动统一技能工作流；之后直接描述 UI 设计、实现或审查任务即可。也可以输入 `/skills`，选择 **UI Design Studio** 后附上任务。
+## 从斜杠菜单直接调用
 
-插件设置已声明统一入口为 onboarding skill，所以执行 **Setup** 会直接打开 UI Design Studio。Codex 不支持把插件技能注册成一个任意的 `/ui-design` 自定义斜杠命令；这里使用 `/plugins → Setup` 作为真正可执行的斜杠启动流程。运行 `codex plugin list --marketplace ui-design` 可查看插件安装状态。
+**Codex 桌面端**：在聊天框输入 `/ui`，从候选项中选 **UI Design Studio**（`ui-design`），接着写需求并发送。无需先打开插件管理或执行 Setup。只发送技能时，默认只读审查当前界面；找不到页面时会询问目标。
+
+`/ui` 是[桌面端斜杠菜单](https://learn.chatgpt.com/docs/reference/slash-commands)的搜索前缀，不是独立命令。若搜索不到，新开会话，输入 `/` 后按显示名查找。**Codex CLI** 使用 `/skills` 选择同一技能；`/plugins` 用于管理插件。
 
 ## 使用示例
 
-先通过 `/skills` 选择 **UI Design Studio**，再发送：
+选中 **UI Design Studio** 后，任选一条发送：
 
 ```text
 为现有 React 项目设计订单管理页，复用 shadcn/ui，包含加载、空列表和失败重试状态。

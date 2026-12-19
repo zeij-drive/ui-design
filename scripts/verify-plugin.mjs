@@ -23,7 +23,6 @@ assert.deepEqual(marketplace.plugins.map(p => p.name), [manifest.name]);
 assert.deepEqual(marketplace.plugins[0].source, { source: "local", path: "./" });
 assert.equal(manifest.name, "ui-design");
 assert.equal(manifest.skills, "./skills/");
-assert.equal(manifest.onboardingSkill, "./skills/ui-design/SKILL.md");
 assert.equal(manifest.mcpServers, "./.mcp.json");
 
 const router = await read("skills/ui-design/SKILL.md");
@@ -40,7 +39,8 @@ for (const name of ["ui_design_shadcn", "ui_design_playwright"]) {
 }
 const pluginInterface = await read("skills/ui-design/agents/openai.yaml");
 assert.match(pluginInterface, /display_name: "UI Design Studio"/);
-assert.match(pluginInterface, /default_prompt: "Use \$ui-design/);
+assert.match(pluginInterface, /default_prompt: "[^"\n]*\$ui-design\b/);
+assert.match(pluginInterface, /short_description: "ui-design .{15,53}"/);
 assert.match(mcpServers.ui_design_shadcn.args.join(" "), /^-y shadcn@\d+\.\d+\.\d+ mcp$/);
 assert.match(mcpServers.ui_design_playwright.args.join(" "), /^-y @playwright\/mcp@\d+\.\d+\.\d+ --headless --isolated$/);
 console.log(`ui-design ${manifest.version} OK: 1 marketplace entry, 5 skills, 2 MCP configurations`);

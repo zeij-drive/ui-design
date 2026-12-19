@@ -1,4 +1,4 @@
 interface:
   display_name: "UI Design Studio"
-  short_description: "Design, build, audit and test a frontend with four integrated tools."
-  default_prompt: "Use $ui-design to design, build, audit, or verify this frontend."
+  short_description: "ui-design 统一入口：设计、实现、审查界面并验证浏览器交互"
+  default_prompt: "使用 $ui-design 处理当前界面任务。未指定任务时只审查当前页面，不修改代码。"

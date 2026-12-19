@@ -1,9 +1,11 @@
 ---
 name: ui-design
-description: "UI Design Studio: directly build, redesign, review, or improve frontend pages and components. Combines UI UX Pro Max for design systems; Impeccable for production design direction, critique, and polish; shadcn/ui for component lookup and composition; and Playwright for real browser checks. Start from Codex /plugins → UI Design Studio → Setup, choose in /skills, or invoke with $ui-design."
+description: "UI Design Studio (ui-design) — 设计、实现、审查或优化前端界面，按需调用 UI UX Pro Max、Impeccable、shadcn/ui 和 Playwright。"
 ---
 
 # UI Design Studio
+
+When selected, execute the accompanying task directly. Do not show a menu or require another invocation. If invoked alone, review the current frontend or selected page without edits and report the highest-impact issues first. If no UI target can be identified, ask for a page, file, URL or brief.
 
 Use this skill as the entry point for frontend work. It combines four focused capabilities that remain available as their own skills:
 

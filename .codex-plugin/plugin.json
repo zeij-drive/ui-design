@@ -1,6 +1,6 @@
 {
   "name": "ui-design",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Unified UI design engineering toolkit combining UI UX Pro Max, Impeccable, shadcn/ui, and Playwright.",
   "author": {
     "name": "zeij-drive"
@@ -18,7 +18,6 @@
     "frontend"
   ],
   "skills": "./skills/",
-  "onboardingSkill": "./skills/ui-design/SKILL.md",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "UI Design Studio",
