@@ -3,13 +3,13 @@
     "ui_design_shadcn": {
       "command": "npx",
       "args": ["-y", "shadcn@4.24.1", "mcp"],
-      "startup_timeout_sec": 30,
+      "startup_timeout_sec": 120,
       "tool_timeout_sec": 120
     },
     "ui_design_playwright": {
       "command": "npx",
       "args": ["-y", "@playwright/mcp@0.0.88", "--headless", "--isolated"],
-      "startup_timeout_sec": 30,
+      "startup_timeout_sec": 120,
       "tool_timeout_sec": 120
     }
   }

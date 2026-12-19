@@ -26,7 +26,15 @@ codex plugin marketplace add ./ui-design
 codex plugin add ui-design --marketplace ui-design
 ```
 
-安装后，在 Codex 中描述你要设计、实现、审查或验证的界面；统一技能会按任务组合这四项能力。
+安装后新开 Codex 会话，输入 `$ui-design` 选择统一入口。用 `codex plugin list --marketplace ui-design` 查看安装状态。
+
+## 使用示例
+
+```text
+$ui-design 为现有 React 项目设计订单管理页，复用 shadcn/ui，包含加载、空列表和失败重试状态。
+$ui-design 只审查结账页，不改代码。按影响排序列出键盘操作、表单反馈和手机布局问题。
+$ui-design 用 Playwright 检查 http://localhost:3000 的筛选流程，对比桌面与手机截图。
+```
 
 ## 包含内容
 
@@ -46,14 +54,14 @@ LICENSES/                  # 上游开源协议与第三方声明
 
 ## MCP 配置与环境要求
 
-插件按需启动两个独立命名的 MCP 服务，避免与已有配置冲突：
+插件注册两个独立命名的 MCP 服务，避免与已有配置冲突：
 
 - `ui_design_shadcn`：`npx -y shadcn@4.24.1 mcp`
 - `ui_design_playwright`：`npx -y @playwright/mcp@0.0.88 --headless --isolated`
 
-需要 **Node.js 20.18.1 或更高版本**。首次使用时，npm 会下载 MCP 及浏览器相关依赖，因此需要网络连接。浏览器采用无头、隔离会话，不会共享或持久化个人浏览器配置。
-
-更喜欢命令行浏览器工作流时，使用内置的 Playwright CLI 技能；Impeccable Windows 启动器会在首次运行时按上游校验和下载对应的引擎。
+- **Node.js ≥ 20.18.1**（含 npm、npx）用于 MCP；本地设计检索需要 **Python 3**（建议 3.11+，仅使用标准库）。
+- 首次使用需联网获取 npm 包和 Impeccable 原生引擎。引擎按上游校验和验证，插件不包含浏览器或引擎二进制文件。
+- Playwright MCP 默认使用 Chrome，采用无头、隔离会话。如果找不到浏览器，请安装 Chrome 后重试。CLI 备用入口为 `npx -y @playwright/cli@0.1.27 --help`，不需要全局安装。
 
 ## 锁定的上游版本
 
@@ -61,7 +69,7 @@ LICENSES/                  # 上游开源协议与第三方声明
 | --- | --- |
 | UI UX Pro Max | `2.15.0` · `0e3b53b6ee21e4c5e7c2b8a0a2daf55238f98eb2` |
 | Impeccable | `4.13.16` · `46fe6de8d5e75961bf8c950f2b6126ca9044c7a6` |
-| shadcn/ui | `b37b8de86abf8da35698ac8a0249118959330ed6` |
+| shadcn/ui | MCP `4.24.1` · `b37b8de86abf8da35698ac8a0249118959330ed6` |
 | Playwright CLI | `0.1.27` · `d699ce8a1bab86b75e25caf3c465b821b1ca24a1` |
 | Playwright MCP | npm `0.0.88` |
 

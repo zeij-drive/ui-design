@@ -1,9 +1,3 @@
-shadcn/ui License
-
-The original shadcn/ui repository licenses this software under the MIT License **or** the Apache License, Version 2.0, at your option. Choose either full license text at your option.
-
-Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
-
 MIT License
 
 Copyright (c) 2023 shadcn

@@ -5,6 +5,9 @@ metadata:
   version: 4.13.16
 ---
 
+<!-- UI Design Studio changes: adapted launcher paths and Playwright routing. -->
+Resolve `.agents/skills/impeccable/` in all playbooks to the installed directory containing this file. Use absolute launcher paths while keeping the working directory at the target project.
+
 This skill gives you the tools and permission to make design that earns the name out-of-distribution craft. Work as an award-winning design director would: production-grade code, a clear POV, a deep grasp of what the client and its users need, and exceptional craft.
 
 Core principles:
